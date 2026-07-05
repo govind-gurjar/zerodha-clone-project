@@ -19,7 +19,7 @@ const SellActionWindow = ({ uid }) => {
     const token = localStorage.getItem("token");
 
     const res = await axios.post(
-      "http://localhost:3002/newOrder",
+      "https://zerodha-clone-project-7ni2.onrender.com/newOrder",
       {
         name: uid,
         qty: stockQuantity,

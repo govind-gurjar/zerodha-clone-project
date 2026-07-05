@@ -11,7 +11,7 @@ const Menu = () => {
     const token = localStorage.getItem("token");
 
     axios
-      .get("http://localhost:3002/api/auth/user", {
+      .get("https://zerodha-clone-project-7ni2.onrender.com/api/auth/user", {
         headers: {
           Authorization: token,
         },
@@ -36,7 +36,7 @@ const Menu = () => {
     localStorage.removeItem("token");
     alert("Logout Successful");
 
-    window.location.href = "http://localhost:3000/login";
+    window.location.href = "https://zerodha-clone-project-1.onrender.com/login";
   };
 
   const menuClass = "menu";

@@ -26,7 +26,7 @@ function Signup() {
 
     try {
       const res = await axios.post(
-        "http://localhost:3002/api/auth/signup",
+        "https://zerodha-clone-project-7ni2.onrender.com/api/auth/signup",
         {
           fullName: user.fullName,
           email: user.email,
