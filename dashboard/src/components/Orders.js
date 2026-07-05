@@ -8,7 +8,7 @@ const Orders = () => {
     const token = localStorage.getItem("token");
 
     axios
-      .get("https://zerodha-clone-project-sql1.onrender.com/allOrders", {
+      .get("http://localhost:3002/allOrders", {
         headers: {
           Authorization: token,
         },

@@ -19,7 +19,7 @@ function Login() {
 
     try {
       const res = await axios.post(
-        "https://zerodha-clone-project-sql1.onrender.com/api/auth/login",
+        "http://localhost:3002/api/auth/login",
         formData
       );
 
@@ -29,9 +29,9 @@ function Login() {
       alert("Login Successful");
 
       //dashboard open
+      //window.location.href = "http://localhost:3001";
       window.location.href =
-       "https://zerodha-clone-project-sql1.onrender.com/?token=" + res.data.token;
-
+       "http://localhost:3001/?token=" + res.data.token;
     } catch (err) {
       alert(err.response?.data?.message || "Login Failed");
     }
