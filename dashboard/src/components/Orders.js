@@ -1,22 +1,3 @@
-/* import React from "react";
-import { Link } from "react-router-dom";
-
-const Orders = () => {
-  return (
-    <div className="orders">
-      <div className="no-orders">
-        <p>You haven't placed any orders today</p>
-
-        <Link to={"/"} className="btn">
-          Get started
-        </Link>
-      </div>
-    </div>
-  );
-};
-
-export default Orders; */
-
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 
@@ -27,7 +8,7 @@ const Orders = () => {
     const token = localStorage.getItem("token");
 
     axios
-      .get("http://localhost:3002/allOrders", {
+      .get("https://zerodha-clone-project-sql1.onrender.com/allOrders", {
         headers: {
           Authorization: token,
         },

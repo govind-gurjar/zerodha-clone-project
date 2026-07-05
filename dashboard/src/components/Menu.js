@@ -11,7 +11,7 @@ const Menu = () => {
     const token = localStorage.getItem("token");
 
     axios
-      .get("http://localhost:3002/api/auth/user", {
+      .get("https://zerodha-clone-project-sql1.onrender.com/api/auth/user", {
         headers: {
           Authorization: token,
         },
@@ -116,10 +116,7 @@ const Menu = () => {
         </ul>
         <hr />
 
-        {/*  <div className="profile" onClick={handleProfileClick}>
-          <div className="avatar">ZU</div>
-          <p className="username">USERID</p>
-        </div> */}
+        
 
         <div className="profile" onClick={handleProfileClick}>
           <div className="avatar">

@@ -13,7 +13,7 @@ const Holdings = () => {
 
 
   axios
-    .get("http://localhost:3002/allHoldings", {
+    .get("https://zerodha-clone-project-sql1.onrender.com/allHoldings", {
       headers: {
         Authorization: token,
       },

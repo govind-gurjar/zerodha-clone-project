@@ -13,23 +13,13 @@ const SellActionWindow = ({ uid }) => {
   const [stockQuantity, setStockQuantity] = useState(1);
   const [stockPrice, setStockPrice] = useState(0.0);
 
-  /* const handleBuyClick = () => {
-    axios.post("http://localhost:3002/newOrder", {
-      name: uid,
-      qty: stockQuantity,
-      price: stockPrice,
-      mode: "BUY",
-    });
-
-    GeneralContext.closeBuyWindow();
-  }; */
 
   const handleSellClick = async () => {
   try {
     const token = localStorage.getItem("token");
 
     const res = await axios.post(
-      "http://localhost:3002/newOrder",
+      "https://zerodha-clone-project-sql1.onrender.com/newOrder",
       {
         name: uid,
         qty: stockQuantity,
