@@ -29,9 +29,8 @@ function Login() {
       alert("Login Successful");
 
       //dashboard open
-      //window.location.href = "http://localhost:3001";
       window.location.href =
-       "http://localhost:3001/?token=" + res.data.token;
+       "https://zerodha-clone-project-sql1.onrender.com/?token=" + res.data.token;
 
     } catch (err) {
       alert(err.response?.data?.message || "Login Failed");

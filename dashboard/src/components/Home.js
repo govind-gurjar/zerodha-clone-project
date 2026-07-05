@@ -17,7 +17,7 @@ useEffect(() => {
   const token = localStorage.getItem("token");
 
   if (!token) {
-    window.location.href = "http://localhost:3000/login";
+    window.location.href = "https://zerodha-clone-project-sql1.onrender.com/login";
   }
 }, []);
 
