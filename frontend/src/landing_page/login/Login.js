@@ -30,7 +30,7 @@ function Login() {
 
       //dashboard open
       window.location.href =
-       "https://zerodha-clone-project-2.onrender.com/?token=" + res.data.token;
+       "https://zerodha-clone-project-2-tdgm.onrender.com/?token=" + res.data.token;
     } catch (err) {
       alert(err.response?.data?.message || "Login Failed");
     }

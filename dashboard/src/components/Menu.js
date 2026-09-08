@@ -36,7 +36,7 @@ const Menu = () => {
     localStorage.removeItem("token");
     alert("Logout Successful");
 
-    window.location.href = "https://zerodha-clone-project-1.onrender.com/login";
+    window.location.href = "https://zerodha-clone-project-1-nuzm.onrender.com/login";
   };
 
   const menuClass = "menu";
