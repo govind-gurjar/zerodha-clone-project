@@ -17,7 +17,7 @@ useEffect(() => {
   const token = localStorage.getItem("token");
 
   if (!token) {
-    window.location.href = "https://zerodha-clone-project-7ni2.onrender.com/login";
+    window.location.href = "https://zerodha-clone-project-wpvk.onrender.com/login";
   }
 }, []);
 

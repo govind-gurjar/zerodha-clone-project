@@ -11,7 +11,7 @@ const Menu = () => {
     const token = localStorage.getItem("token");
 
     axios
-      .get("https://zerodha-clone-project-7ni2.onrender.com/api/auth/user", {
+      .get("https://zerodha-clone-project-wpvk.onrender.com/api/auth/user", {
         headers: {
           Authorization: token,
         },

@@ -13,7 +13,7 @@ const Holdings = () => {
 
 
   axios
-    .get("https://zerodha-clone-project-7ni2.onrender.com/allHoldings", {
+    .get("https://zerodha-clone-project-wpvk.onrender.com/allHoldings", {
       headers: {
         Authorization: token,
       },

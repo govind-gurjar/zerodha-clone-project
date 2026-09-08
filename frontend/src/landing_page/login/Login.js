@@ -19,7 +19,7 @@ function Login() {
 
     try {
       const res = await axios.post(
-        "https://zerodha-clone-project-7ni2.onrender.com/api/auth/login",
+        "https://zerodha-clone-project-wpvk.onrender.com/api/auth/login",
         formData
       );
 
